@@ -88,7 +88,8 @@ $jenis_list = ['Mahasiswa', 'Dosen', 'Tenaga Kependidikan'];
 
             <div class="form-group">
                 <label>Alamat <span class="req">*</span></label>
-                <textarea name="alamat" placeholder="Masukkan alamat lengkap..." required><?= htmlspecialchars($baris['alamat']); ?></textarea>
+                <textarea name="alamat" placeholder="Masukkan alamat lengkap..." required>
+                <?= htmlspecialchars($baris['alamat']); ?></textarea>
             </div>
 
             <div class="btn-row">

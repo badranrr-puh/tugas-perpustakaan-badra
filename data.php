@@ -1,5 +1,8 @@
 <?php
+session_start();
+
 require_once "koneksi.php";
+require_once "auth.php";
 
 $query = "SELECT * FROM anggota ORDER BY nama_lengkap ASC";
 $hasil = mysqli_query($koneksi, $query);
@@ -20,6 +23,10 @@ $jumlah = $hasil ? mysqli_num_rows($hasil) : 0;
     <a href="dashboard.php">Dashboard</a>
     <a href="form_anggota.php">Daftar Anggota</a>
     <a href="data.php" class="active">Data Anggota</a>
+    <form action="logout.php" method="POST" style="display:inline;"
+    onsubmit="return confirm('Yakin ingin logout?');">
+        <button type="submit" class="btn btn-logout">Logout</button>
+    </form>
 </div>
 
 <div class="wrapper">
